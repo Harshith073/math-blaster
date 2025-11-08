@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Blaster 🚀</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <!-- Main Menu Screen -->
+        <div id="menu-screen" class="screen active">
+            <h1 class="game-title">
+                <span class="title-math">Math</span>
+                <span class="title-blaster">Blaster</span>
+                <span class="rocket">🚀</span>
+            </h1>
+            <p class="subtitle">Test Your Arithmetic Speed!</p>
+
+            <div class="difficulty-selector">
+                <h2>Select Difficulty</h2>
+                <div class="difficulty-buttons">
+                    <button class="difficulty-btn easy" data-difficulty="easy">
+                        <span class="emoji">😊</span>
+                        <span class="label">Easy</span>
+                        <span class="details">Numbers 1-20 | 15s | +10pts</span>
+                    </button>
+                    <button class="difficulty-btn medium" data-difficulty="medium">
+                        <span class="emoji">🤔</span>
+                        <span class="label">Medium</span>
+                        <span class="details">Numbers 1-50 | 12s | +20pts</span>
+                    </button>
+                    <button class="difficulty-btn hard" data-difficulty="hard">
+                        <span class="emoji">🔥</span>
+                        <span class="label">Hard</span>
+                        <span class="details">Numbers 1-100 | 10s | +30pts</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="scoreboard-preview">
+                <h3>🏆 High Scores</h3>
+                <div id="high-scores-list"></div>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <div class="game-header">
+                <div class="stat-box">
+                    <span class="stat-label">Score</span>
+                    <span id="score" class="stat-value">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Streak</span>
+                    <span id="streak" class="stat-value">0</span>
+                    <span id="multiplier" class="multiplier"></span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Time</span>
+                    <span id="timer" class="stat-value">15</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <div id="question" class="question"></div>
+            </div>
+
+            <div class="answer-container">
+                <input type="number" id="answer-input" placeholder="Type your answer..." autocomplete="off">
+                <button id="submit-btn" class="submit-btn">Submit</button>
+            </div>
+
+            <div class="feedback-container">
+                <div id="feedback" class="feedback"></div>
+            </div>
+
+            <button id="quit-btn" class="quit-btn">Quit Game</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameover-screen" class="screen">
+            <h1 class="gameover-title">Game Over!</h1>
+
+            <div class="final-stats">
+                <div class="final-stat">
+                    <span class="final-label">Final Score</span>
+                    <span id="final-score" class="final-value">0</span>
+                </div>
+                <div class="final-stat">
+                    <span class="final-label">Best Streak</span>
+                    <span id="final-streak" class="final-value">0</span>
+                </div>
+                <div class="final-stat">
+                    <span class="final-label">Questions Answered</span>
+                    <span id="questions-answered" class="final-value">0</span>
+                </div>
+                <div class="final-stat">
+                    <span class="final-label">Accuracy</span>
+                    <span id="accuracy" class="final-value">0%</span>
+                </div>
+            </div>
+
+            <div id="new-high-score" class="new-high-score hidden">
+                🎉 New High Score! 🎉
+            </div>
+
+            <div class="gameover-buttons">
+                <button id="play-again-btn" class="play-again-btn">Play Again</button>
+                <button id="menu-btn" class="menu-btn">Main Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particle effects container -->
+    <div id="particles-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
